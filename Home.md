@@ -1,1 +1,22 @@
-Welcome to the awesome-consumer-iot-hacks wiki!
+Xiaomi Mi Smart Home
+====================
+
+Xiaomi Mi Smart Home ~= Aqara ~= Lumi (Lumi appears to be a hub/gateway codename, Aqara appears to be a marketing name for some "embedded" devices like light switches).
+
+For almost any tool below, Hub/Gateway should be of version 2 (with Internet radio support).
+
+Code
+----
+
+* [Python bindngs for the Xiaomi Mi Home zigbee hub and associated devices](https://github.com/jon1012/mihome)
+* [PowerShell module to interact with developer-unlocked Xiaomi Mi Smart Home devices](https://github.com/TDabasinskas/Xiaomi)
+* [HomeBridge plugin for Aqara gateway and devices](https://github.com/snOOrz/homebridge-aqara)
+
+* [Homey (https://www.athom.com/) app for Xiaomi Mi Robot Vacuum Cleaner](https://github.com/jghaanstra/com.robot.xiaomi-mi)
+* [Python library & console tool for controlling Xiaomi Vacuum cleaner robot](https://github.com/rytilahti/python-mirobo) - Also seems to know about other Mi devices: https://github.com/rytilahti/python-mirobo/blob/master/mirobo/protocol.py#L18 
+* [ioBroker plugin for Xiaomi vacuum cleaner](https://github.com/ioBroker/ioBroker.mihome-vacuum)
+
+Blogs
+-----
+
+* [Xiaomi Smart-Home Hub protocol and interface (to MQTT)](https://notes.jmsinfor.com/blog/post/admin/Xiaomi-Hub)
