@@ -16,7 +16,10 @@ Code
 * [Python library & console tool for controlling Xiaomi Vacuum cleaner robot](https://github.com/rytilahti/python-mirobo) - Also seems to know about other Mi devices: https://github.com/rytilahti/python-mirobo/blob/master/mirobo/protocol.py#L18 
 * [ioBroker plugin for Xiaomi vacuum cleaner](https://github.com/ioBroker/ioBroker.mihome-vacuum)
 
-Blogs
------
+Docs/Blogs
+----------
 
 * [Xiaomi Smart-Home Hub protocol and interface (to MQTT)](https://notes.jmsinfor.com/blog/post/admin/Xiaomi-Hub)
+* [Lumi Gateway Local API](https://github.com/louisZL/lumi-gateway-local-api) - Chinese, rendered on https://louiszl.gitbooks.io/lumi-gateway-local-api/content/ 
+* http://drops.xmd5.com/static/drops/tips-10450.html - "Protocol description ?"
+* https://github.com/DameMirai/DameStudy/wiki/Xiaomi-socket-protocol-finding-%5Bfailed-now...%5D
