@@ -5,6 +5,8 @@ Xiaomi Mi Smart Home ~= Aqara ~= Lumi (Lumi appears to be a hub/gateway codename
 
 For almost any tool below, Hub/Gateway should be of version 2 (with Internet radio support).
 
+"Multiple gateways are not supported, however the Smart Socket/Plug acts as a wireless repeater so you can use these to extend network range." (According to Domoticz wiki below.)
+
 Code
 ----
 
@@ -23,3 +25,5 @@ Docs/Blogs
 * [Lumi Gateway Local API](https://github.com/louisZL/lumi-gateway-local-api) - Chinese, rendered on https://louiszl.gitbooks.io/lumi-gateway-local-api/content/ 
 * http://drops.xmd5.com/static/drops/tips-10450.html - "Protocol description ?"
 * https://github.com/DameMirai/DameStudy/wiki/Xiaomi-socket-protocol-finding-%5Bfailed-now...%5D
+
+* [Domoticz - Xiaomi Gateway (Aqara)](https://www.domoticz.com/wiki/Xiaomi_Gateway_(Aqara))
