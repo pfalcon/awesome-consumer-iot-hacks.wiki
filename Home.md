@@ -30,5 +30,6 @@ Docs/Blogs/Forums
 * https://github.com/DameMirai/DameStudy/wiki/Xiaomi-socket-protocol-finding-%5Bfailed-now...%5D
 * https://community.smartthings.com/t/release-xiaomi-sensors-and-button-beta/77576?source_topic_id=31948 - Using with Samsung SmartThings
 * http://802154.blogspot.com.tr/ - Teardowns and Zigbee-level hacking
+* https://www.youtube.com/watch?v=nTo3qi_hsuw - Hub teardown video
 
 * [Domoticz - Xiaomi Gateway (Aqara)](https://www.domoticz.com/wiki/Xiaomi_Gateway_(Aqara))
