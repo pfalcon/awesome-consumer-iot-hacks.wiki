@@ -17,13 +17,18 @@ Code
 * [Homey (https://www.athom.com/) app for Xiaomi Mi Robot Vacuum Cleaner](https://github.com/jghaanstra/com.robot.xiaomi-mi)
 * [Python library & console tool for controlling Xiaomi Vacuum cleaner robot](https://github.com/rytilahti/python-mirobo) - Also seems to know about other Mi devices: https://github.com/rytilahti/python-mirobo/blob/master/mirobo/protocol.py#L18 
 * [ioBroker plugin for Xiaomi vacuum cleaner](https://github.com/ioBroker/ioBroker.mihome-vacuum)
+* [Samsung SmartThings plugin for Xiaomi Mi Home devices](https://github.com/a4refillpad/Xiaomi)
 
-Docs/Blogs
+* [Node package for Xiaomi Mi Flora Plant Sensor](https://github.com/demirhanaydin/node-mi-flora)
+
+Docs/Blogs/Forums
 ----------
 
 * [Xiaomi Smart-Home Hub protocol and interface (to MQTT)](https://notes.jmsinfor.com/blog/post/admin/Xiaomi-Hub)
 * [Lumi Gateway Local API](https://github.com/louisZL/lumi-gateway-local-api) - Chinese, rendered on https://louiszl.gitbooks.io/lumi-gateway-local-api/content/ 
 * http://drops.xmd5.com/static/drops/tips-10450.html - "Protocol description ?"
 * https://github.com/DameMirai/DameStudy/wiki/Xiaomi-socket-protocol-finding-%5Bfailed-now...%5D
+* https://community.smartthings.com/t/release-xiaomi-sensors-and-button-beta/77576?source_topic_id=31948 - Using with Samsung SmartThings
+* http://802154.blogspot.com.tr/ - Teardowns and Zigbee-level hacking
 
 * [Domoticz - Xiaomi Gateway (Aqara)](https://www.domoticz.com/wiki/Xiaomi_Gateway_(Aqara))
