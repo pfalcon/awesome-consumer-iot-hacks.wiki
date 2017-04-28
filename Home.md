@@ -10,7 +10,7 @@ For almost any tool below, Hub/Gateway should be of version 2 (with Internet rad
 Code
 ----
 
-* [Python bindngs for the Xiaomi Mi Home zigbee hub and associated devices](https://github.com/jon1012/mihome)
+* [Python bindings for the Xiaomi Mi Home zigbee hub and associated devices](https://github.com/jon1012/mihome)
 * [PowerShell module to interact with developer-unlocked Xiaomi Mi Smart Home devices](https://github.com/TDabasinskas/Xiaomi)
 * [HomeBridge plugin for Aqara gateway and devices](https://github.com/snOOrz/homebridge-aqara)
 
@@ -33,3 +33,8 @@ Docs/Blogs/Forums
 * https://www.youtube.com/watch?v=nTo3qi_hsuw - Hub teardown video
 
 * [Domoticz - Xiaomi Gateway (Aqara)](https://www.domoticz.com/wiki/Xiaomi_Gateway_(Aqara))
+
+Teardowns
+---------
+
+* https://www.youtube.com/watch?v=n-oDjSixRN4 - Gateway teardown, connecting UART for log (in Russian). So, gateway is not Linux based, but MCU-based system built on FreeRTOS.
