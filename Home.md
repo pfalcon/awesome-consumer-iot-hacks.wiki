@@ -38,3 +38,8 @@ Teardowns
 ---------
 
 * https://www.youtube.com/watch?v=n-oDjSixRN4 - Gateway teardown, connecting UART for log (in Russian). So, gateway is not Linux based, but MCU-based system built on FreeRTOS.
+
+Hardware
+--------
+
+Zigbee: All devices appear to use Jennic (now part of NXP) JN5169. Architecture: Beyondsemi-hacked OpenRISC, 512KB flash, 32KB RAM. Unlike classical Jennic chips like JN5139, JN5148 which used external serial flash for bootloading into large (96-128KB) RAM, new JN5169 has on-chip XIP flash and smaller RAM. http://www.nxp.com/documents/data_sheet/JN5169.pdf
