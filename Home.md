@@ -25,7 +25,7 @@ Docs/Blogs/Forums
 ----------
 
 * [Xiaomi Smart-Home Hub protocol and interface (to MQTT)](https://notes.jmsinfor.com/blog/post/admin/Xiaomi-Hub)
-* [Lumi Gateway Local API](https://github.com/louisZL/lumi-gateway-local-api) - Chinese, rendered on https://louiszl.gitbooks.io/lumi-gateway-local-api/content/ 
+* [Lumi Gateway Local API](https://github.com/louisZL/lumi-gateway-local-api) - Chinese, rendered on https://louiszl.gitbooks.io/lumi-gateway-local-api/content/ , [google translate](https://translate.google.com/translate?sl=zh-CN&tl=en&js=y&prev=_t&ie=UTF-8&u=https%3A%2F%2Flouiszl.gitbooks.io%2Flumi-gateway-local-api%2Fcontent%2Fdevice_read_write.html&edit-text=)
 * http://drops.xmd5.com/static/drops/tips-10450.html - "Protocol description ?"
 * https://github.com/DameMirai/DameStudy/wiki/Xiaomi-socket-protocol-finding-%5Bfailed-now...%5D
 * https://community.smartthings.com/t/release-xiaomi-sensors-and-button-beta/77576?source_topic_id=31948 - Using with Samsung SmartThings
