@@ -34,10 +34,17 @@ Docs/Blogs/Forums
 
 * [Domoticz - Xiaomi Gateway (Aqara)](https://www.domoticz.com/wiki/Xiaomi_Gateway_(Aqara))
 
+* [Zigbee-level Hacking](http://faire-ca-soi-meme.fr) (in Frech)
+  * [Zigbee master key guessing](http://faire-ca-soi-meme.fr/hack/2017/04/24/hack-xiaomi-mi-smarthome-decouverte-de-clef/)
+  * [Zigbee battery voltage encoding](http://faire-ca-soi-meme.fr/hack/2017/06/30/xiaomi-mi-gestion-tensions-de-piles/)
+  * See also Teardowns section below
+
 Teardowns
 ---------
 
 * https://www.youtube.com/watch?v=n-oDjSixRN4 - Gateway teardown, connecting UART for log (in Russian). So, gateway is not Linux based, but MCU-based system built on FreeRTOS.
+* [Temperature/humidity sensor teardown, connecting UART and reprogramming](http://faire-ca-soi-meme.fr/domotique/2017/02/27/hack-xiaomi-mi-smart-temperature-and-humidity-sensor/)
+* [PIR sensor teardown, reprogramming into sniffer](http://faire-ca-soi-meme.fr/domotique/2017/03/13/hack-xiaomi-mi-smarthome-zigbee-sniffer/)
 
 Hardware
 --------
