@@ -56,4 +56,4 @@ Programming pads/UART are known (see Teardowns section).
 Sniffing 802.15.4/ZigBee traffic
 --------------------------------
 
-CC2531 USB Sniffer. Either TI proprietary GUI sniffer (Windows), or https://github.com/mitshell/CC2531 kinda works (to work more reliably, should listen one/few channels instead of all).
+CC2531 USB Sniffer. Either TI proprietary GUI sniffer (Windows), or https://github.com/mitshell/CC2531 kinda works (to work more reliably, should listen one/few channels instead of all). More in Github search: https://github.com/search?utf8=%E2%9C%93&q=cc2531&type=
