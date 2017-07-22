@@ -52,3 +52,8 @@ Hardware
 Zigbee: All devices appear to use Jennic (now part of NXP) JN5169. Architecture: Beyondsemi-hacked OpenRISC, 512KB flash, 32KB RAM. Unlike classical Jennic chips like JN5139, JN5148 which used external serial flash for bootloading into large (96-128KB) RAM, new JN5169 has on-chip XIP flash and smaller RAM. http://www.nxp.com/documents/data_sheet/JN5169.pdf
 
 Programming pads/UART are known (see Teardowns section).
+
+Sniffing 802.15.4/ZigBee traffic
+--------------------------------
+
+CC2531 USB Sniffer. Either TI proprietary GUI sniffer (Windows), or https://github.com/mitshell/CC2531 kinda works (to work more reliably, should listen one/few channels instead of all).
