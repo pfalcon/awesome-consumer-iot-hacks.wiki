@@ -12,8 +12,8 @@ Same numeric product name may heave wild varying underlying tech, depending on s
 * Hi3516CV300 - ARM926@800MHz
 * Hi3516CV100/200 - ARM926@440/550MHz
 * Hi3516EV100 - ARM926@800 MHz
-* Hi3518EV200/201 - ARM926@550MHz - builtin 64MB RAM
-* Hi3518C - ARM926@400MHz - no builtin RAM
+* Hi3518EV200/201 - ARM926@550MHz - builtin 64MB RAM, SDK Linux 3.4
+* Hi3518C - ARM926@400MHz - no builtin RAM, SDK Linux 3.0
 
 Goke Based
 ==========
