@@ -14,6 +14,12 @@ Same numeric product name may heave wild varying underlying tech, depending on s
 * Hi3516EV100 - ARM926@800 MHz
 * Hi3518EV200/201 - ARM926@550MHz - builtin 64MB RAM, SDK Linux 3.4
 * Hi3518C - ARM926@400MHz - no builtin RAM, SDK Linux 3.0
+* Hi3518A - ARM926@400MHz - no builtin RAM, SDK Linux 3.0
+
+---
+
+* [Hi3518C vs Hi3518E (half-gossip)](http://cctvcamerafactory.com/blog/hi3518c-vs-hi3518e-ip-camera-module-difference/)
+* https://www.unifore.net/ip-video-surveillance/ip-camera-soc-hi3518e-vs-hi3518c.html
 
 Goke Based
 ==========
