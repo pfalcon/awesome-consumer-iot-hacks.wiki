@@ -16,3 +16,10 @@ Same numeric product name may heave wild varying underlying tech, depending on s
 
 Goke Based
 ==========
+http://www.goke.com/en/index.php?g=home&m=products&a=show&id=8
+
+* GK7101 - ARM1176@600MHZ
+* GK7102 - ARM1176@600MHZ
+
+* https://github.com/ant-thomas/zsgx1hacks
+
