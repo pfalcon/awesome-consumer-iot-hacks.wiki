@@ -1,0 +1,18 @@
+HiSilicon Based
+===============
+http://www.hisilicon.com/en/Products/ProductList/Surveillance
+
+Same numeric product name may heave wild varying underlying tech, depending on suffix letters.
+
+* Hi3559AV100 - 2xA73@2GHz+2xA53@1.5GHz
+* Hi3519V101 - Cortex A17@1.2GHz+Cortex A7@800MHz big.LITTLE Architecture
+* Hi3516AV200 - A17@ 1.25GHz+A7@ 800MHz
+* Hi3516AV100 - Cortex A7@600MHz
+* Hi3516DV100 - Cortex A7@600MHz
+* Hi3516CV300 - ARM926@800MHz
+* Hi3516CV100/200 - ARM926@440/550MHz
+* Hi3516EV100 - ARM926@800 MHz
+* Hi3518EV200/201 - ARM926@550MHz
+
+Goke Based
+==========
