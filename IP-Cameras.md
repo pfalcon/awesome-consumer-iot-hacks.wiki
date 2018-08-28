@@ -23,6 +23,7 @@ Same numeric product name may heave wild varying underlying tech, depending on s
 
 ## Projects
 * https://github.com/hi35xx
+* https://github.com/yxg-hi35xx/hi35xx-buildroot
 
 Goke Based
 ==========
