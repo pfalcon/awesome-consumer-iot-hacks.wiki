@@ -16,10 +16,13 @@ Same numeric product name may heave wild varying underlying tech, depending on s
 * Hi3518C - ARM926@400MHz - no builtin RAM, SDK Linux 3.0
 * Hi3518A - ARM926@400MHz - no builtin RAM, SDK Linux 3.0
 
----
+## Articles/blogs
 
 * [Hi3518C vs Hi3518E (half-gossip)](http://cctvcamerafactory.com/blog/hi3518c-vs-hi3518e-ip-camera-module-difference/)
 * https://www.unifore.net/ip-video-surveillance/ip-camera-soc-hi3518e-vs-hi3518c.html
+
+## Projects
+* https://github.com/hi35xx
 
 Goke Based
 ==========
@@ -30,3 +33,9 @@ http://www.goke.com/en/index.php?g=home&m=products&a=show&id=8
 
 * https://github.com/ant-thomas/zsgx1hacks
 * http://adamwesterberg.se/blog/cheap-chinese-camera-teardown
+
+General
+=======
+
+* https://zftlab.org/
+* https://zftlab.org/pages/2015090300.html
