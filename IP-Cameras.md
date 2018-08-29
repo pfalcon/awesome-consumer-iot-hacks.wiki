@@ -20,6 +20,7 @@ Same numeric product name may heave wild varying underlying tech, depending on s
 
 * [Hi3518C vs Hi3518E (half-gossip)](http://cctvcamerafactory.com/blog/hi3518c-vs-hi3518e-ip-camera-module-difference/)
 * https://www.unifore.net/ip-video-surveillance/ip-camera-soc-hi3518e-vs-hi3518c.html
+* https://felipe.astroza.cl/hacking-hi3518-based-ip-camera/
 
 ## Projects
 * https://github.com/hi35xx
