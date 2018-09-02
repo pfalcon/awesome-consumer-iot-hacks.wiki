@@ -28,6 +28,18 @@ professional use"
 * https://github.com/hi35xx
 * https://github.com/yxg-hi35xx/hi35xx-buildroot
 
+XMSilicon Based
+===============
+Silicon spin-off of XiongMai (proverbial XMEye named after it).
+
+http://www.xiongmaisilicon.com/pro_detail?sn=pro&dicId=90&proId=0
+
+* XM510A1 - 32MB RAM builtin?
+* XM510FX1 - 64MB RAM builtin?
+* XM510AX1-B - 64MB RAM builtin?
+* XM510WX1-B - 64MB RAM builtin?
+
+
 Goke Based
 ==========
 http://www.goke.com/en/index.php?g=home&m=products&a=show&id=8
