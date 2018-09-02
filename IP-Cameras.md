@@ -34,10 +34,11 @@ Silicon spin-off of XiongMai (proverbial XMEye named after it).
 
 http://www.xiongmaisilicon.com/pro_detail?sn=pro&dicId=90&proId=0
 
-* XM510A1 - 32MB RAM builtin?
-* XM510FX1 - 64MB RAM builtin?
-* XM510AX1-B - 64MB RAM builtin?
-* XM510WX1-B - 64MB RAM builtin?
+* XM510
+  * XM510A1 - 32MB RAM builtin?
+  * XM510FX1 - 64MB RAM builtin?
+  * XM510AX1-B - 64MB RAM builtin?
+  * XM510WX1-B - 64MB RAM builtin?
 
 
 Goke Based
