@@ -23,6 +23,7 @@ professional use"
 * [Hi3518C vs Hi3518E (half-gossip)](http://cctvcamerafactory.com/blog/hi3518c-vs-hi3518e-ip-camera-module-difference/)
 * https://www.unifore.net/ip-video-surveillance/ip-camera-soc-hi3518e-vs-hi3518c.html
 * https://felipe.astroza.cl/hacking-hi3518-based-ip-camera/
+* http://mark4h.blogspot.com/2017/07/hi3518-camera-module-part-1-replacing.html, [part 2],(http://mark4h.blogspot.co.uk/2017/08/hi3518-camera-module-part-2-getting.html) [part 3](http://mark4h.blogspot.com/2017/09/hi3518-camera-module-part-3-capturing.html), https://github.com/mark4h/HI3518-SC1035
 
 ## Projects
 * https://github.com/hi35xx
