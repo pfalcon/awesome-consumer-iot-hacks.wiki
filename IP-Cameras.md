@@ -64,3 +64,4 @@ General
 * https://www.unifore.net/blog/
 * http://forum.videon.spb.ru/viewforum.php?f=24
 * http://www.cctvsp.ru/articles/all
+* https://habr.com/company/sigrand/blog/217317/
