@@ -49,8 +49,12 @@ http://www.goke.com/en/index.php?g=home&m=products&a=show&id=8
 * GK7101 - ARM1176@600MHZ
 * GK7102 - ARM1176@600MHZ
 
-* https://github.com/ant-thomas/zsgx1hacks
 * http://adamwesterberg.se/blog/cheap-chinese-camera-teardown
+
+* https://github.com/ant-thomas/zsgx1hacks
+* https://github.com/kfowlks/DG-M1Q
+* https://github.com/yuvadm/DG-M1Q
+
 
 General
 =======
