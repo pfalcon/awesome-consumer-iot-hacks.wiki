@@ -57,5 +57,6 @@ General
 
 * https://zftlab.org/
 * https://zftlab.org/pages/2015090300.html
+* https://www.unifore.net/blog/
 * http://forum.videon.spb.ru/viewforum.php?f=24
 * http://www.cctvsp.ru/articles/all
