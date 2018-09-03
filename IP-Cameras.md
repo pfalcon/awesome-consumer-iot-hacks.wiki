@@ -31,7 +31,7 @@ professional use"
 
 XMSilicon Based
 ===============
-Silicon spin-off of XiongMai (proverbial XMEye named after it).
+Silicon spin-off of XiongMai (http://www.xiongmaitech.com/en/) (proverbial XMEye named after it).
 
 http://www.xiongmaisilicon.com/pro_detail?sn=pro&dicId=90&proId=0
 
@@ -57,3 +57,5 @@ General
 
 * https://zftlab.org/
 * https://zftlab.org/pages/2015090300.html
+* http://forum.videon.spb.ru/viewforum.php?f=24
+* http://www.cctvsp.ru/articles/all
