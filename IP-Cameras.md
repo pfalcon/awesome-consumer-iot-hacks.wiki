@@ -65,3 +65,5 @@ General
 * http://forum.videon.spb.ru/viewforum.php?f=24
 * http://www.cctvsp.ru/articles/all
 * https://habr.com/company/sigrand/blog/217317/
+* http://www.openipcam.com/forum/
+* https://ipcamtalk.com/
