@@ -55,6 +55,14 @@ http://www.goke.com/en/index.php?g=home&m=products&a=show&id=8
 * https://github.com/kfowlks/DG-M1Q
 * https://github.com/yuvadm/DG-M1Q
 
+Grain Media Based
+=================
+http://www.grain-media.com/html/8136S_8135S.htm
+
+* GM8135S - ARM 600MHZ, 64MB builtin RAM
+* GM8136S - ARM 600MHZ, 128MB builtin RAM
+
+* https://github.com/zzerrg/gmfwtools
 
 General
 =======
